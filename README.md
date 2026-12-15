@@ -1,6 +1,6 @@
 # Hi, I'm Monisha M P 👋
 
-### Computer Science Engineering Student | Backend & Full-Stack Developer
+### Computer Science Student | Java & Spring Boot | Full-Stack Development | AI Engineering | DSA | Building scalable systems.
 
 I enjoy building practical software and solving engineering problems, with a growing focus on backend systems, API design, cloud-native development, and AI-assisted developer tools.
 
